@@ -22,4 +22,11 @@ fs.writeFile(path.join(__dirname, "template", "index.html"), "<h1>Hello World</h
 fs.appendFile(path.join(__dirname, "template", "index.html"), "<p>This is a paragraph.</p>", err => {
     if (err) throw new Error();
     console.log("File updated successfully!");
+
+    fs.readFile(path.join(__dirname, "template", "index.html"), "utf-8", (err, data) => {
+        console.log(Buffer.from(data).toString());
+        
+        if (err) throw new Error();
+        console.log(data);
+    })
 })
