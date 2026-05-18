@@ -1,14 +1,10 @@
-// console.log('Hello, World!', __dirname);
-// console.log('This is a test file to demonstrate the use of __dirname in Node.js');
+const path = require("path");
 
-// console.log('Hello, World!', __filename);
-// console.log('This is a test file to demonstrate the use of __filename in Node.js');
+console.log(path.basename(__filename));
+console.log(path.dirname(__filename));
+console.log(path.extname(__filename));
 
-const userData = require("./user");
-const carData = require("./car");
+console.log(path.parse(__filename));
 
-console.log('User Data:', userData.user);
-userData.LoggerUser(userData.user);
-
-console.log('Car Data:', carData.car);
-carData.LoggerCar(carData.car);
+console.log(path.join(__dirname, "templates", "hello.html"));
+console.log(path.resolve(__dirname, "templates", "/hello.html"));
