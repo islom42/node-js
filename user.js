@@ -4,4 +4,4 @@ const LoggerUser = (user) => {
     console.log(`User Age: ${user.age}`);
     console.log(`User Email: ${user.email}`);
 };
-module.exports = (user, LoggerUser);
+module.exports = { user, LoggerUser };

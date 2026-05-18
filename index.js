@@ -8,5 +8,7 @@ const userData = require("./user");
 const carData = require("./car");
 
 console.log('User Data:', userData.user);
+userData.LoggerUser(userData.user);
 
 console.log('Car Data:', carData.car);
+carData.LoggerCar(carData.car);

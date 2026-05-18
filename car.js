@@ -4,4 +4,4 @@ const LoggerCar = (car) => {
     console.log(`Car Model: ${car.model}`);
     console.log(`Car Year: ${car.year}`);
 };
-module.exports = (car, LoggerCar);
+module.exports = { car, LoggerCar };
