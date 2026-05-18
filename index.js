@@ -1,10 +1,25 @@
+const fs = require("fs");
 const path = require("path");
 
-console.log(path.basename(__filename));
-console.log(path.dirname(__filename));
-console.log(path.extname(__filename));
+// // Create a directory if it doesn't exist
+// fs.mkdir(path.join(__dirname, "template"), err => {
+//     if (err) throw new Error();
+//     console.log("Directory created successfully!");
+// })
 
-console.log(path.parse(__filename));
+// fs.mkdir(path.join(__dirname, "notes"), err => {
+//     if (err) throw new Error();
+//     console.log("Directory created successfully!");
+// })
 
-console.log(path.join(__dirname, "templates", "hello.html"));
-console.log(path.resolve(__dirname, "templates", "/hello.html"));
+// Writing to a file
+
+fs.writeFile(path.join(__dirname, "template", "index.html"), "<h1>Hello World</h1>", err => {
+    if (err) throw new Error();
+    console.log("File created successfully!");
+})
+
+fs.appendFile(path.join(__dirname, "template", "index.html"), "<p>This is a paragraph.</p>", err => {
+    if (err) throw new Error();
+    console.log("File updated successfully!");
+})
